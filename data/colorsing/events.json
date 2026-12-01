@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "coverage": "partial",
   "events": [
     {
@@ -40,14 +40,14 @@
     },
     {
       "name": "ColorSing DREAM FES 2027",
-      "start": "2027-02-11T00:00",
-      "end": "2027-02-11T23:59",
+      "start": "2027-02-11T15:00",
+      "end": "2027-02-11T19:00",
       "entryStart": null,
       "entryEnd": null,
       "min": null,
       "max": null,
-      "url": "https://colorsing-event.wraptas.site/events",
-      "source": "ColorSingイベントカレンダー",
+      "url": "https://colorsing-event.wraptas.site/3a0c1bbbc67480c4a977f34e59ef6a54",
+      "source": "ColorSingイベント詳細（開催時間予定）",
       "thumbnail": null
     },
     {
