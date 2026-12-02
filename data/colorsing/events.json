@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "coverage": "partial",
   "events": [
     {
@@ -180,6 +180,18 @@
       "entryEnd": "2026-11-12T11:59",
       "url": "https://colorsing-event.wraptas.site/3e9c1bbbc674800a80f4f2b01c0ab75b",
       "source": "ColorSingイベント詳細",
+      "thumbnail": null
+    },
+    {
+      "name": "ColorSing × INCS TOENTER 人気ボカロP4名集結！次世代シンガー楽曲制作プロジェクト！",
+      "start": "2026-12-27T12:00",
+      "end": "2026-12-29T23:59",
+      "entryStart": null,
+      "entryEnd": null,
+      "min": null,
+      "max": null,
+      "url": "https://colorsing-event.wraptas.site/events",
+      "source": "ColorSingイベントカレンダー",
       "thumbnail": null
     }
   ]
