@@ -13,3 +13,55 @@ body .yuppi-standard-footer a{color:#f4eaff;text-decoration:none;font-size:.85re
 body .yuppi-standard-footer small{color:#c9b9dc;font-size:.75rem}
 body .yuppi-standard-header a:focus-visible,body .yuppi-standard-footer a:focus-visible{outline:2px solid #ffe7aa;outline-offset:4px}
 @media(max-width:700px){body .yuppi-standard-header .yuppi-standard-nav{padding:12px;justify-content:center;gap:8px}body .yuppi-standard-header nav{justify-content:center;gap:4px 12px}body .yuppi-standard-header nav a{font-size:.78rem}body .yuppi-standard-footer{padding:22px 12px}}
+
+/* December 2026 — White & Gold Christmas */
+:root{color-scheme:light;--ink:#49351e;--muted:#6e5b45;--gold:#89601e;--accent:#94651e}
+html body{background:radial-gradient(ellipse at top,#fff 0,#fffaf0 65%,#f4e8d0 100%);color:#49351e}
+body .yuppi-standard-header,body .yuppi-common-header,body .site-header{background:linear-gradient(110deg,#fff,#fff5df);color:#49351e;border-color:#d4b36b}
+body .yuppi-standard-header .yuppi-standard-brand,body .yuppi-common-header .yuppi-common-brand,body .site-header .brand,body .yuppi-standard-header nav a,body .site-header .navlinks a{color:#765019}
+body .yuppi-standard-header nav a:hover,body .yuppi-standard-header nav a[aria-current=page]{color:#a66b14}
+body .yuppi-standard-footer,body .yuppi-site-footer{background:linear-gradient(#fffaf0,#f1dfb9);color:#594323;border-color:#c9a052}
+body .yuppi-standard-footer .yuppi-footer-name,body .yuppi-standard-footer a,body .yuppi-site-footer .yuppi-footer-links a,body .yuppi-standard-footer small,body .yuppi-site-footer small{color:#765019}
+body .hero,body .soft,body .cta{background:radial-gradient(ellipse at top,#fff 0,#fff9ec 65%,#f4e6c8);color:#49351e}
+body .hero:before{background-image:radial-gradient(circle,#d8b35c 1px,transparent 2px),radial-gradient(circle,#fff 2px,transparent 3px);opacity:.65}
+body .hero .wrap > .eyebrow:first-child{background:transparent}
+body .galaxy-art,body .profile-hero{border-radius:20px;border:1px solid #d9bd7e;box-shadow:0 8px 24px #a77c3020}
+body .hero h1,body .event-countdowns>h2,body .card h3,body .artist-head h3,body .site-updates h3,body .heading{color:#80571b;text-shadow:none}
+body .hero .song-hero-title h1,body .hero .song-hero-title .eyebrow{color:#fff5ce;text-shadow:0 2px 5px #38220c,0 0 12px #38220c}
+body .heading{background:none}
+body .card,body .countdown,body .event-grid .countdown-colorsing,body .event-grid .countdown-pococha,body .stat,body .controls,body .artist-card,body .site-updates,body .schedule-calendar,body .schedule-type-list>div,body .panel,body .content-card,body .game-selection,body .sixpanel{background:linear-gradient(145deg,#fff,#fff9eb);border-color:#d5b36c;color:#49351e;box-shadow:0 5px 18px #a77c3014}
+body .artist-head,body .timebox,body .game-selection-links a,body .sixcard{background:linear-gradient(120deg,#fff8e7,#f1dfb8);color:#594323;border-color:#d5b36c}
+body .btn,body button,body .search-row button,body .filter-btn,body .calendar-toolbar button,body .mobile-pad .action,body .action{background:linear-gradient(135deg,#fff9e7,#e6c678);color:#553b13;border-color:#b78b3d;text-shadow:none}
+body button:hover,body .btn:hover,body .filter-btn.active,body .game-selection-links a:hover,body .game-selection-links a[aria-current=page]{background:linear-gradient(135deg,#f7e4af,#d5a94e);color:#49351e}
+body .search-row input,body select,body .ranklab select{background:#fffdf7;color:#49351e;border-color:#c9a052}
+body .event-platform,body .event-date,body .countdown-label,body .event-details,body .event-trademark,body .timebox b,body .timebox span,body .site-updates-label,body .site-updates time,body .site-updates a,body .price,body .score,body .song-meta,body .song-updated,body .profile-card-link,body .calendar-toolbar h3,body .calendar-weekday,body .calendar-legend,body .schedule-types h3,body .schedule-type-list b,body .schedule-type-list span,body .calendar-note,body .icon-badge,body .profile-row dt,body .bubble strong,body .sub,body .bottom,body .game-selection,body .game-selection-links a{color:#765019}
+body .calendar-cell{background:#fffdf8;color:#49351e;border-color:#e3d2af}
+body .calendar-cell.has-stream{background:#fff3d8}
+body .calendar-cell.is-sunday,body .calendar-weekday:first-child{color:#a33737}
+body .calendar-cell.is-saturday,body .calendar-weekday:nth-child(7){color:#315e83}
+body .calendar-stream{background:#f4e7ca;color:#49351e}
+body .calendar-stream.live{background:#e8f1e5;color:#31563c}
+body .calendar-stream.event{background:#f3dfad;color:#654414}
+body .calendar-event-link,body .calendar-event-link:hover,body .calendar-event-link:focus{color:#654414}
+body .ranklab,body .ranklab .labstat,body .ranklab .labchart,body .ranklab .labstatus{background:#fffaf0;color:#49351e;border-color:#d5b36c}
+body .ranklab h1,body .ranklab h2,body .ranklab label,body .ranklab th,body .ranklab .labstat b,body .ranklab .labnote,body #labpoint,body #labhistory{color:#765019}
+body #monthly-goals{background:radial-gradient(ellipse at top,#fff,#f7e9c9);color:#49351e}
+body #monthly-goals h2,body #monthly-goals p,body #monthly-goals .goal-grid article{color:#594323}
+body #monthly-goals .goal-grid article{background:#fffdf8;border-color:#d5b36c}
+body #monthly-goals .goal-track{background:#e8dcc2}
+body #monthly-goals .goal-track span{background:linear-gradient(90deg,#e6c678,#b88a36)}
+body #monthly-goals .goal-grid article .btn{background:linear-gradient(135deg,#fff9e7,#e6c678);color:#553b13}
+body #connect .pococha-connect{background:#fffaf0;border-color:#d5b36c}
+body #connect .pococha-connect-note small{color:#6e5b45}
+body #iconDialog{background:#fffaf0;color:#49351e}
+body #dialogCaption,body .dialog-close{color:#765019}
+body .icon-preview{background:#fff9eb}
+body .icon-heading{background:linear-gradient(120deg,#fff,#f4e6c8)}
+body .icon-heading p{color:#594323}
+body .dpad .center{background:#e8d7b2}
+body main>h1{color:#80571b;text-shadow:none}
+body .shooting-star{filter:sepia(1)}
+body .yuppi-standard-header:after{content:"❄  ✦  🎄  MERRY CHRISTMAS  🎄  ✦  ❄";display:block;text-align:center;letter-spacing:.16em;font-size:.72rem;font-weight:700;color:#89601e;padding:5px;background:linear-gradient(90deg,#fff,#f5e5bd,#fff);border-top:1px solid #ead9b5}
+body:after{content:"";position:fixed;inset:0;z-index:30;pointer-events:none;background-image:radial-gradient(circle,#fff 0 2px,#c7a65e55 2.5px,transparent 4px),radial-gradient(circle,#d6b56c88 0 1px,transparent 2px);background-size:137px 173px,211px 257px;animation:yuppi-xmas-snow 24s linear infinite;opacity:.48}
+@keyframes yuppi-xmas-snow{from{background-position:0 -173px,30px -257px}to{background-position:137px 346px,241px 514px}}
+@media(prefers-reduced-motion:reduce){body:after{animation:none}}
