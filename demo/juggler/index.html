@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ジャグラー設定判別ツール | DEMO</title>
+<style>
+:root{color-scheme:dark;--bg:#10151f;--card:#181f2b;--edge:#303b4c;--text:#f5f7fa;--muted:#a8b5c7;--accent:#ffce76;--teal:#81e3cf;--danger:#ffb4b4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 8% 0%,#283647 0,transparent 35%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;line-height:1.6}main{max-width:1100px;margin:auto;padding:25px 20px 50px}header{padding:12px 0 24px;border-bottom:1px solid var(--edge);margin-bottom:22px}h1{font-size:clamp(25px,4.5vw,42px);line-height:1.3;letter-spacing:-.045em;margin:8px 0}h2{font-size:19px;margin:0 0 13px;letter-spacing:.01em}h3{font-size:14px;margin:5px 0 10px;color:var(--muted)}p{margin:0 0 10px}.eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.15em;color:var(--accent)}.tag{border:1px solid #6f5a39;border-radius:100px;padding:2px 9px;color:var(--accent);letter-spacing:.07em;background:#342a1f}.sub{color:var(--muted);font-size:13px}.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}.panel{padding:20px;border:1px solid var(--edge);border-radius:17px;background:var(--card);box-shadow:0 10px 25px #0002}.stack{display:grid;gap:16px}.section-label{font-size:12px;font-weight:800;color:var(--teal);letter-spacing:.06em;margin-bottom:12px}.section{padding:15px 0;border-bottom:1px solid var(--edge)}.section:first-of-type{padding-top:0}.section:last-of-type{border:0}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}label{display:block;font-size:12px;font-weight:650;color:var(--muted);margin-bottom:5px}input,select,button{font:inherit}input,select{width:100%;min-width:0;height:45px;border:1px solid #435064;border-radius:8px;background:#101721;color:var(--text);padding:8px 10px;font-size:16px}input:focus,select:focus,button:focus-visible,summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}input::placeholder{color:#738197}input[type=checkbox]{width:17px;height:17px;accent-color:var(--teal);margin:0}.check{display:flex;align-items:flex-start;gap:8px;margin-top:12px;font-size:12px;font-weight:500}.hint{font-size:11px;line-height:1.6;color:var(--muted);margin:7px 0 0}.block{margin-top:12px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}button{cursor:pointer;border-radius:9px;border:1px solid var(--edge);padding:10px 14px;font-size:14px;font-weight:750;color:var(--text);background:#263141;min-height:44px}button.primary{flex:1 1 120px;background:var(--accent);border-color:var(--accent);color:#221b10}button:hover{filter:brightness(1.1)}.alert{color:var(--danger);font-size:13px;margin-top:10px}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.metric{background:#101721;border:1px solid var(--edge);padding:11px 9px;border-radius:10px;min-width:0}.metric .name{font-size:11px;color:var(--muted);display:block}.metric strong{display:block;font-size:clamp(15px,2.5vw,21px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;margin-top:3px}.result-top{background:linear-gradient(135deg,#253a3d,#1b292d);border:1px solid #3e5c59;padding:16px;border-radius:12px;margin:12px 0}.result-top .big{font-size:30px;font-weight:850;color:var(--teal);line-height:1.4;display:block}.bars{display:grid;gap:12px}.barrow{display:grid;grid-template-columns:45px 1fr 57px;gap:10px;align-items:center;font-size:13px}.track{height:13px;background:#111822;border-radius:5px;overflow:hidden}.fill{height:100%;background:#729fa9;border-radius:5px}.barrow.best .fill{background:var(--teal)}.barrow.best{color:var(--teal);font-weight:800}.percent{text-align:right;font-variant-numeric:tabular-nums}.empty{color:var(--muted);font-size:13px;padding:20px 0;text-align:center}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px;text-align:right;white-space:nowrap}th,td{padding:9px 7px;border-bottom:1px solid var(--edge);font-variant-numeric:tabular-nums}th{color:var(--muted);font-weight:600}td:first-child,th:first-child{text-align:left}tr:last-child td{border-bottom:0}details summary{cursor:pointer;font-weight:650;color:var(--text);font-size:14px}footer{font-size:12px;color:var(--muted);margin-top:25px}footer a{color:var(--teal)}[hidden]{display:none!important}
+@media(max-width:760px){main{padding:16px 12px 35px}.layout{grid-template-columns:1fr}.panel{padding:15px}.grid3{gap:7px}input{padding:8px 7px}.metric{padding:9px 7px}}@media(max-width:360px){.grid3,.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow"><span>SLOT DATA LAB</span><span class="tag">DEMO v0.1</span></div><h1>ジャグラー設定判別ツール</h1><p class="sub">現行6号機 10機種対応 ／ 2026年12月04日版</p><p class="sub">実戦前後のデータを入力して、出現率と設定別の参考尤度を比較。</p></header>
+<div class="layout">
+<div class="panel"><h2>実戦データ入力</h2><form id="form" novalidate>
+<div class="section"><div class="section-label">01　機種選択</div><label for="machine">ジャグラーシリーズ</label><select id="machine" required><option value="my6">マイジャグラーⅥ</option><option value="neo">ネオアイムジャグラーEX</option><option value="ultra">ウルトラミラクルジャグラー</option><option value="mr">ミスタージャグラー</option><option value="girls">ジャグラーガールズSS</option><option value="gogo">ゴーゴージャグラー3</option><option value="happy">ハッピージャグラーVⅢ</option><option value="my5">マイジャグラーⅤ</option><option value="funky">ファンキージャグラー2</option><option value="im">アイムジャグラーEX（6号機・各パネル）</option></select><p class="hint" id="model-year"></p></div>
+<div class="section"><div class="section-label">02　スタート時</div><div class="grid3">
+<div><label for="sg">スタートG回数</label><input id="sg" type="number" inputmode="numeric" min="0" step="1" placeholder="0"></div>
+<div><label for="sb">BB開始数</label><input id="sb" type="number" inputmode="numeric" min="0" step="1" placeholder="0"></div>
+<div><label for="sr">RB開始数</label><input id="sr" type="number" inputmode="numeric" min="0" step="1" placeholder="0"></div></div><p class="hint">実戦開始時の累計表示。空欄の場合は0として計算します。</p></div>
+<div class="section"><div class="section-label">03　終了時・回転数</div><div class="grid3">
+<div><label for="eg">終了G回数</label><input id="eg" type="number" inputmode="numeric" min="0" step="1" placeholder="例 4500"></div>
+<div><label for="eb">BB終了時回数</label><input id="eb" type="number" inputmode="numeric" min="0" step="1" placeholder="例 18"></div>
+<div><label for="er">RB終了時回数</label><input id="er" type="number" inputmode="numeric" min="0" step="1" placeholder="例 15"></div></div>
+<div class="block"><label for="games">総回転数（実戦区間）</label><input id="games" type="number" inputmode="numeric" min="1" step="1" placeholder="終了G − スタートG を自動計算"><p class="hint">任意で直接入力できます。終了Gも入力した場合は差分と一致させてください。通常時の回転数を使用し、ボーナス消化中は除外してください。</p><p class="hint" id="autogames" aria-live="polite"></p></div></div>
+<div class="section"><div class="section-label">04　小役カウント（任意）</div><div class="grid3">
+<div><label for="grape">ぶどう回数</label><input id="grape" type="number" inputmode="numeric" min="0" step="1" placeholder="未計測"></div>
+<div><label for="cherry">チェリー回数</label><input id="cherry" type="number" inputmode="numeric" min="0" step="1" placeholder="未計測"></div>
+<div><label for="overlap">チェリー重複回数</label><input id="overlap" type="number" inputmode="numeric" min="0" step="1" placeholder="未計測"></div></div>
+<p class="hint">いずれも実戦区間の回数を入力。チェリーは重複分を含む総数。0回と未計測（空欄）は区別します。</p>
+<label class="check"><input id="usegrape" type="checkbox" checked> ぶどうの非公式解析値も設定別比較に使用する</label></div>
+<div class="actions"><button class="primary" type="submit">設定を比較する</button><button type="button" id="sample">サンプル</button><button type="button" id="reset">リセット</button></div><div id="error" class="alert" role="alert" hidden></div></form></div>
+<div class="stack">
+<section class="panel"><h2>設定別 参考尤度</h2><p class="sub">設定1〜6を同じ事前確率として比較</p><div id="empty" class="empty">実戦データを入力すると、設定ごとの比較結果がここに表示されます。</div>
+<div id="results" hidden aria-live="polite"><div class="result-top"><span class="sub">入力データに最も近い設定</span><span class="big" id="best"></span><span class="sub" id="basis"></span></div><div class="bars" id="bars"></div><p class="hint" id="sample-note"></p></div><p class="hint">表示割合は統計モデル上の相対的な適合度であり、実際の設定・勝率・将来の結果を保証するものではありません。</p></section>
+<section class="panel"><h2>実戦区間の集計</h2><div class="metrics" id="metrics"></div></section>
+<section class="panel"><details open><summary>選択機種の設定別 基準確率</summary><p class="hint">BB・RBはメーカー公表値。ぶどうは非公式解析値（参考）。すべて1/N表記。</p><div class="table-wrap"><table><thead><tr><th>設定</th><th>BB</th><th>RB</th><th>合算</th><th>ぶどう※</th></tr></thead><tbody id="specs"></tbody></table></div></details></section>
+</div></div>
+<footer><p>このページはデモ版です。チェリーと重複は実測率のみ表示し、設定別尤度には未反映です。設定別に信頼できる基準値と計数条件を確認後に対応します。少ない回転数では結果が大きく変動します。無理のない範囲でお楽しみください。</p><p>参照： <a href="https://www.kitadenshi.co.jp/slot/" target="_blank" rel="noopener">北電子・製品情報（BB/RB）</a> ・ <a href="https://kenslo65536.com/hanbetsu/juggler.html" target="_blank" rel="noopener">現行機種別ぶどう解析値（参考）</a></p><p>非公式の独立したデモツールです。メーカーとは無関係です。</p></footer>
+</main>
+<script>
+"use strict";
+const DATA={"my6":{"name":"マイジャグラーⅥ","year":"2026.10","b":[273.1,270.8,266.4,254,240.1,229.1],"r":[409.6,385.5,336.1,290,268.6,229.1],"g":[5.91,5.87,5.83,5.8,5.76,5.67]},"neo":{"name":"ネオアイムジャグラーEX","year":"2025.09","b":[273.1,269.7,269.7,259,259,255],"r":[439.8,399.6,331,315.1,255,255],"g":[6.02,6.02,6.02,6.02,6.02,5.8]},"ultra":{"name":"ウルトラミラクルジャグラー","year":"2024.12","b":[267.5,261.1,256,242.7,233.2,216.3],"r":[425.6,402.1,350.5,322.8,297.9,277.7],"g":[5.93,5.93,5.93,5.93,5.87,5.81]},"mr":{"name":"ミスタージャグラー","year":"2024.07","b":[268.6,267.5,260.1,249.2,240.9,237.4],"r":[374.5,354.2,331,291.3,257,237.4],"g":[6.24,6.18,6.14,6.1,6.06,6.02]},"girls":{"name":"ジャグラーガールズSS","year":"2024.04","b":[273.1,270.8,260.1,250.1,243.6,226],"r":[381,350.5,316.6,281.3,270.8,252.1],"g":[6.01,6.01,6.01,6.01,5.92,5.89]},"gogo":{"name":"ゴーゴージャグラー3","year":"2023.07","b":[259,258,257,254,247.3,234.9],"r":[354.2,332.7,306.2,268.6,247.3,234.9],"g":[6.25,6.2,6.15,6.07,6,5.92]},"happy":{"name":"ハッピージャグラーVⅢ","year":"2022.10","b":[273.1,270.8,263.2,254,239.2,226],"r":[397.2,362.1,332.7,300.6,273.1,256],"g":[6.04,6.01,5.98,5.86,5.84,5.82]},"my5":{"name":"マイジャグラーⅤ","year":"2021.12","b":[273.1,270.8,266.4,254,240.1,229.1],"r":[409.6,385.5,336.1,290,268.6,229.1],"g":[5.91,5.87,5.83,5.8,5.76,5.67]},"funky":{"name":"ファンキージャグラー2","year":"2021.10","b":[266.4,259,256,249.2,240.1,219.9],"r":[439.8,407.1,366.1,322.8,299.3,262.1],"g":[5.94,5.93,5.88,5.83,5.8,5.77]},"im":{"name":"アイムジャグラーEX（6号機・各パネル）","year":"2020.12","b":[273.1,269.7,269.7,259,259,255],"r":[439.8,399.6,331,315.1,255,255],"g":[6.02,6.02,6.02,6.02,6.02,5.8]}};
+const $=id=>document.getElementById(id);
+const fields=["sg","sb","sr","eg","eb","er","games","grape","cherry","overlap"];
+const metricNames=["実戦回転数","BB回数","RB回数","BB確率","RB確率","合算確率","ぶどう確率","チェリー確率","チェリー重複率"];
+function get(id, fallback=null){const raw=$(id).value;if(raw==="")return fallback;const x=Number(raw);if(!Number.isSafeInteger(x)||x<0)throw Error("すべての回数は0以上の整数で入力してください。");return x;}
+function calculate(d, n, b, r, grape) {
+  // Multinomial likelihood. The unknown multinomial coefficient cancels between settings.
+  const scores=d.b.map((den,i)=>{
+    const pb=1/den,pr=1/d.r[i],pg=grape===null?0:1/d.g[i];
+    return b*Math.log(pb)+r*Math.log(pr)+(grape===null?0:grape*Math.log(pg))+(n-b-r-(grape??0))*Math.log(1-pb-pr-pg);
+  });
+  const max=Math.max(...scores),weights=scores.map(s=>Math.exp(s-max)),sum=weights.reduce((a,b)=>a+b,0);
+  return weights.map(w=>w/sum*100);
+}
+const rate=(n,k,dec=1)=>k===null||!n?"—":k===0?"0回":"1/"+(n/k).toFixed(dec);
+function showMetrics(values=metricNames.map(()=> "—")){
+  $("metrics").innerHTML=metricNames.map((name,i)=>'<div class="metric"><span class="name">'+name+'</span><strong>'+values[i]+'</strong></div>').join("");
+}
+function model(){
+  const d=DATA[$("machine").value];$("model-year").textContent="導入時期："+d.year+" ／ 設定1〜6";
+  $("specs").innerHTML=d.b.map((b,i)=>'<tr><td>設定'+(i+1)+'</td><td>1/'+b.toFixed(1)+'</td><td>1/'+d.r[i].toFixed(1)+'</td><td>1/'+(1/(1/b+1/d.r[i])).toFixed(1)+'</td><td>1/'+d.g[i].toFixed(2)+'</td></tr>').join("");
+}
+function invalidate(){ $("results").hidden=true;$("empty").hidden=false;$("error").hidden=true;showMetrics();}
+function showAuto(){try{const end=get("eg"),start=get("sg",0);$("autogames").textContent=end===null?"":end>=start?"差分から計算した総回転数："+(end-start).toLocaleString("ja-JP")+" G":"終了GがスタートGを下回っています。";}catch{$("autogames").textContent="";}}
+function run(event){
+  event?.preventDefault();invalidate();
+  try{
+    const sg=get("sg",0),sb=get("sb",0),sr=get("sr",0),eg=get("eg"),eb=get("eb"),er=get("er"),manual=get("games");
+    const n=manual??(eg===null?null:eg-sg);
+    if(eg!==null&&eg<sg)throw Error("終了G回数はスタートG回数以上にしてください。");
+    if(manual!==null&&eg!==null&&manual!==eg-sg)throw Error("総回転数と開始・終了Gの差分が一致していません。");
+    if(n===null||n<=0)throw Error("終了G回数、または正の総回転数を入力してください。");
+    if(eb===null||er===null)throw Error("BB・RB終了時回数を両方入力してください。0回の場合も0を入力してください。");
+    if(eb<sb||er<sr)throw Error("BB・RB終了時回数は開始数以上にしてください。");
+    const b=eb-sb,r=er-sr,g=get("grape"),c=get("cherry"),o=get("overlap");
+    if(b+r>n)throw Error("BB・RB合計回数が総回転数を超えています。");
+    if(g!==null&&g+b+r>n)throw Error("ぶどうとBB・RBの合計が総回転数を超えています。");
+    if(c!==null&&c>n)throw Error("チェリー回数が総回転数を超えています。");
+    if(o!==null&&(o>b+r||(c!==null&&o>c)))throw Error("チェリー重複回数はボーナス合計・チェリー回数以下にしてください。");
+    if(g!==null&&c!==null&&g+c>n)throw Error("ぶどうとチェリーの合計が総回転数を超えています。");
+    const use=$("usegrape").checked&&g!==null;
+    const dist=calculate(DATA[$("machine").value],n,b,r,use?g:null);
+    const max=Math.max(...dist),best=dist.indexOf(max);
+    $("best").textContent="設定 "+(best+1)+" ／ "+max.toFixed(1)+"%";
+    $("basis").textContent=use?"BB・RB ＋ ぶどう（参考解析値）":"BB・RB（メーカー公表値）";
+    $("bars").innerHTML=dist.map((p,i)=>'<div class="barrow '+(i===best?'best':'')+'"><span>設定'+(i+1)+'</span><div class="track" role="img" aria-label="'+p.toFixed(1)+'%"><div class="fill" style="width:'+p+'%"></div></div><span class="percent">'+p.toFixed(1)+'%</span></div>').join("");
+    $("sample-note").textContent=n<1000?"参考：少ない回転数のため偶然の偏りが大きくなります。":"参考：同一条件・独立試行を仮定した簡易比較です。";
+    const fmt=x=>x.toLocaleString("ja-JP");
+    showMetrics([fmt(n)+" G",fmt(b)+" 回",fmt(r)+" 回",rate(n,b),rate(n,r),rate(n,b+r),rate(n,g,2),rate(n,c,2),c!==null&&c>0&&o!==null?(100*o/c).toFixed(1)+"%":"—"]);
+    $("empty").hidden=true;$("results").hidden=false;
+  }catch(e){$("error").textContent=e.message;$("error").hidden=false;}
+}
+$("form").addEventListener("submit",run);
+fields.forEach(id=>$(id).addEventListener("input",()=>{invalidate();showAuto();}));
+$("machine").addEventListener("change",()=>{model();invalidate();});
+$("usegrape").addEventListener("change",invalidate);
+$("sample").addEventListener("click",()=>{const sample={sg:1000,sb:3,sr:2,eg:4500,eb:18,er:15,games:"",grape:590,cherry:100,overlap:6};for(const id of fields)$(id).value=sample[id];showAuto();run();});
+$("reset").addEventListener("click",()=>{for(const id of fields)$(id).value="";$("usegrape").checked=true;invalidate();showAuto();});
+model();showMetrics();showAuto();
+</script></body></html>
