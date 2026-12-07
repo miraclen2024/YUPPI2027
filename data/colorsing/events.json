@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "coverage": "partial",
   "events": [
     {
@@ -192,6 +192,18 @@
       "max": null,
       "url": "https://colorsing-event.wraptas.site/events",
       "source": "ColorSingイベントカレンダー",
+      "thumbnail": null
+    },
+    {
+      "name": "日本最大級の冬の祭典「さっぽろ雪まつり」特別ステージ出演権争奪戦❄️🎤",
+      "start": "2026-12-17T12:00",
+      "end": "2026-12-19T23:59",
+      "entryStart": "2026-12-10T00:00",
+      "entryEnd": "2026-12-15T11:59",
+      "min": null,
+      "max": null,
+      "url": "https://faq.colorsing.com/42ac1bbbc674809ba453e4dad930edad",
+      "source": "ColorSingイベント詳細",
       "thumbnail": null
     }
   ]
