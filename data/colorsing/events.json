@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-21",
   "coverage": "partial",
   "events": [
     {
@@ -186,12 +186,12 @@
       "name": "ColorSing × INCS TOENTER 人気ボカロP4名集結！次世代シンガー楽曲制作プロジェクト！",
       "start": "2026-12-27T12:00",
       "end": "2026-12-29T23:59",
-      "entryStart": null,
-      "entryEnd": null,
+      "entryStart": "2026-12-01T00:00",
+      "entryEnd": "2026-12-24T11:59",
       "min": null,
       "max": null,
-      "url": "https://colorsing-event.wraptas.site/events",
-      "source": "ColorSingイベントカレンダー",
+      "url": "https://faq.colorsing.com/422c1bbbc6748091839bf116b659e087",
+      "source": "ColorSing公式",
       "thumbnail": null
     },
     {
@@ -207,7 +207,7 @@
       "thumbnail": null
     },
     {
-      "name": "1フレーズ歌唱コンテスト",
+      "name": "1フレーズ歌唱コンテスト #TheOnePhrase（クリスマスソング）",
       "start": "2026-12-23T09:00",
       "end": "2026-12-25T22:59",
       "entryStart": "2026-12-12T12:00",
@@ -215,8 +215,20 @@
       "resultAt": "2026-12-28T12:00",
       "min": null,
       "max": null,
-      "url": "https://colorsing-event.wraptas.site/events",
-      "source": "ユーザー提供日程（公式未照合）",
+      "url": "https://faq.colorsing.com/432c1bbbc674800db1b1c013548a9a92",
+      "source": "ColorSing公式",
+      "thumbnail": null
+    },
+    {
+      "name": "2027年！輝くLシンガー応援祭！",
+      "start": "2027-01-07T12:00",
+      "end": "2027-01-09T23:59",
+      "entryStart": "2026-12-25T12:00",
+      "entryEnd": "2027-01-05T11:59",
+      "min": 25,
+      "max": null,
+      "url": "https://faq.colorsing.com/438c1bbbc674805e8c71f457925233fa",
+      "source": "ColorSing公式（参加条件あり・59以下／60以上の2部門）",
       "thumbnail": null
     }
   ]

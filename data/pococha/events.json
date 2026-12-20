@@ -178,9 +178,92 @@
       "url": "https://event.pococha.com/ja-jp/festivals/uto_cushion_1_001_223240",
       "thumbnail": null,
       "source": "既存登録・今回未再確認"
+    },
+    {
+      "name": "GIRLS MEETING KANAZAWA ステージ出演権",
+      "start": "2027-01-05",
+      "end": "2027-01-09",
+      "min": null,
+      "max": null,
+      "entryStart": "2026-12-24",
+      "entryEnd": "2027-01-03",
+      "url": "https://report.pococha.com/n/n7634d069478c",
+      "thumbnail": null,
+      "source": "Pococha公式",
+      "dateOnly": true,
+      "rankText": "ダイヤモンド1～6／プラチナ1～3・ゴールド1～3／シルバー1～3"
+    },
+    {
+      "name": "『tulle』アンバサダーオーディション",
+      "start": "2027-01-12",
+      "end": "2027-01-16",
+      "min": null,
+      "max": null,
+      "entryStart": "2026-12-24",
+      "entryEnd": "2027-01-03",
+      "url": "https://report.pococha.com/n/n7634d069478c",
+      "thumbnail": null,
+      "source": "Pococha公式",
+      "dateOnly": true,
+      "rankText": "ダイヤモンド1～6／プラチナ1～3・ゴールド1～3／シルバー1～3・ブロンズ1～3"
+    },
+    {
+      "name": "『Kimono MUSE』創刊号 専属モデル出演権",
+      "start": "2027-01-19",
+      "end": "2027-01-23",
+      "min": null,
+      "max": null,
+      "entryStart": "2027-01-12",
+      "entryEnd": "2027-01-18T01:59",
+      "url": "https://report.pococha.com/n/n7634d069478c",
+      "thumbnail": null,
+      "source": "Pococha公式",
+      "dateOnly": true,
+      "rankText": "ダイヤモンド1～6／プラチナ1～3・ゴールド1～3"
+    },
+    {
+      "name": "新規ライバー限定『Kimono MUSE』専属モデル選抜 #3 準決勝",
+      "start": "2026-12-05",
+      "end": "2026-12-11",
+      "min": null,
+      "max": null,
+      "entryStart": null,
+      "entryEnd": null,
+      "url": "https://report.pococha.com/n/nf5f06dfb80cb",
+      "thumbnail": null,
+      "source": "Pococha公式",
+      "dateOnly": true,
+      "rankText": "新規ライバー限定・公式条件参照"
+    },
+    {
+      "name": "新規ライバー限定『Kimono MUSE』専属モデル選抜 #3 決勝",
+      "start": "2026-12-16",
+      "end": "2026-12-20",
+      "min": null,
+      "max": null,
+      "entryStart": null,
+      "entryEnd": null,
+      "url": "https://report.pococha.com/n/nf5f06dfb80cb",
+      "thumbnail": null,
+      "source": "Pococha公式",
+      "dateOnly": true,
+      "rankText": "新規ライバー限定・公式条件参照"
+    },
+    {
+      "name": "Pococha10周年・ポコガチャ2周年 きせかえミッション",
+      "start": "2027-01-29",
+      "end": "2027-01-30",
+      "min": null,
+      "max": null,
+      "entryStart": null,
+      "entryEnd": null,
+      "url": "https://report.pococha.com/n/n0f40d159ce34",
+      "thumbnail": null,
+      "source": "Pococha公式",
+      "dateOnly": true
     }
   ],
   "coverage": "partial",
   "automatic": false,
-  "updated": "2026-11-26"
+  "updated": "2026-12-21"
 }
