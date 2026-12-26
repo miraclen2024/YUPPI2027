@@ -261,9 +261,22 @@
       "thumbnail": null,
       "source": "Pococha公式",
       "dateOnly": true
+    },
+    {
+      "name": "タイトル未定のパキラっしゅフェス 推しカメ配信",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "min": null,
+      "max": null,
+      "entryStart": null,
+      "entryEnd": null,
+      "url": "https://dena.com/jp/news/5498/",
+      "thumbnail": null,
+      "source": "DeNA公式（有料配信）",
+      "dateOnly": true
     }
   ],
   "coverage": "partial",
   "automatic": false,
-  "updated": "2026-12-21"
+  "updated": "2026-12-26"
 }
