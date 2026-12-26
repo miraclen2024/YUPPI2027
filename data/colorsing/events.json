@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-26",
   "coverage": "partial",
   "events": [
     {
@@ -230,6 +230,19 @@
       "url": "https://faq.colorsing.com/438c1bbbc674805e8c71f457925233fa",
       "source": "ColorSing公式（参加条件あり・59以下／60以上の2部門）",
       "thumbnail": null
+    },
+    {
+      "name": "VAZ presents VOCAL AUDITION 2027",
+      "start": "2027-02-14",
+      "end": "2027-02-28",
+      "entryStart": "2026-12-01",
+      "entryEnd": "2027-01-31T23:59",
+      "min": null,
+      "max": null,
+      "url": "https://prtimes.com/main/html/rd/p/000000055.000154558.html",
+      "source": "ColorSing公式プレスリリース（所属条件あり）",
+      "thumbnail": null,
+      "dateOnly": true
     }
   ]
 }
