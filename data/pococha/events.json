@@ -274,6 +274,19 @@
       "thumbnail": null,
       "source": "DeNA公式（有料配信）",
       "dateOnly": true
+    },
+    {
+      "name": "JOYSOUND認定 歌うまライバー決定戦！2027 Winter",
+      "start": "2027-01-23",
+      "end": null,
+      "min": null,
+      "max": null,
+      "entryStart": null,
+      "entryEnd": null,
+      "url": "https://haishin-lab.com/news/4665/",
+      "thumbnail": null,
+      "source": "配信ラボ（公式発表参照・終了日未確認）",
+      "dateOnly": true
     }
   ],
   "coverage": "partial",
