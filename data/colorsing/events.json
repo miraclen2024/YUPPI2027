@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "coverage": "partial",
   "events": [
     {
@@ -242,6 +242,19 @@
       "url": "https://prtimes.com/main/html/rd/p/000000055.000154558.html",
       "source": "ColorSing公式プレスリリース（所属条件あり）",
       "thumbnail": null,
+      "dateOnly": true
+    },
+    {
+      "name": "ColorSing AWARD 2027 受賞者発表",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "url": "https://colorsing-event.wraptas.site/events",
+      "entryStart": null,
+      "entryEnd": null,
+      "min": null,
+      "max": null,
+      "thumbnail": null,
+      "source": "公式",
       "dateOnly": true
     }
   ]
