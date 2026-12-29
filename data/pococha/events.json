@@ -287,9 +287,22 @@
       "thumbnail": null,
       "source": "配信ラボ（公式発表参照・終了日未確認）",
       "dateOnly": true
+    },
+    {
+      "name": "お正月ミッション",
+      "start": "2027-01-01T00:00",
+      "end": "2027-01-07T23:59",
+      "url": "https://report.pococha.com/n/n3d743a697094",
+      "entryStart": null,
+      "entryEnd": null,
+      "min": null,
+      "max": null,
+      "thumbnail": null,
+      "source": "公式",
+      "dateOnly": false
     }
   ],
   "coverage": "partial",
   "automatic": false,
-  "updated": "2026-12-26"
+  "updated": "2026-12-29"
 }
